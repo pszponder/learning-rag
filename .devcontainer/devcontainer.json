@@ -1,0 +1,7 @@
+{
+    "build": {
+        "context": "..",
+        "dockerfile": "Containerfile"
+    },
+    "postCreateCommand": "scripts/setup"
+}
